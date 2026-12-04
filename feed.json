@@ -386,50 +386,6 @@
       "end_date": "2026-12-29T00:00:00+07:00"
     },
     {
-      "id": "cb45b76a-dbfd-45b8-aeee-c390c62dc161",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Installation House Inlet &amp; Reinstatement Pavement, Lokasi: C-23/2/1-1 s.d C-23/2/1-23, Jadwal: 01-08-2026 s/d 29-12-2026, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P4 - Zone 1",
-      "street": "C-23/2/1-1 s.d C-23/2/1-23",
-      "polyline": "-6.1363809 106.8000168",
-      "start_date": "2026-08-01T00:00:00+07:00",
-      "end_date": "2026-12-29T00:00:00+07:00"
-    },
-    {
-      "id": "c8e25193-12ad-45b1-a1cd-59f1c19eb92f",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Installation House Inlet &amp; Reinstatement Pavement, Lokasi: C-23/2/1-46 s.d C-23/2/1-19, Jadwal: 07-09-2026 s/d 05-01-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P4 - Zone 1",
-      "street": "C-23/2/1-46 s.d C-23/2/1-19",
-      "polyline": "-6.1307054 106.8045598",
-      "start_date": "2026-09-07T00:00:00+07:00",
-      "end_date": "2027-01-05T00:00:00+07:00"
-    },
-    {
-      "id": "4dc64bdd-0437-4a1b-b165-1615e5fae203",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Installation House Inlet &amp; Reinstatement Pavement, Lokasi: C-24/2/1-19.1 s.d C-24/2/1-22, Jadwal: 25-09-2026 s/d 19-01-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P4 - Zone 1",
-      "street": "C-24/2/1-19.1 s.d C-24/2/1-22",
-      "polyline": "-6.1295553 106.8050708",
-      "start_date": "2026-09-25T00:00:00+07:00",
-      "end_date": "2027-01-19T00:00:00+07:00"
-    },
-    {
-      "id": "6ad3944c-50da-4d5e-b045-84957006a029",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: pekerjaan manhole, Lokasi: E-10/1.2, Jadwal: 16/02/2026 s/d 03-12-2026, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Dinas Sumber Daya Air, JSDP Paket 5",
-      "street": "E-10/1.2",
-      "polyline": "-6.1515330 106.8209330",
-      "start_date": "2026-02-16T00:00:00+07:00",
-      "end_date": "2026-12-03T00:00:00+07:00"
-    },
-    {
       "id": "26d12114-ae9f-4db2-8c2f-811ee18d3465",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -483,6 +439,39 @@
       "polyline": "-6.1730767 106.8063844",
       "start_date": "2025-03-01T00:00:00+07:00",
       "end_date": "2027-02-16T00:00:00+07:00"
+    },
+    {
+      "id": "cb45b76a-dbfd-45b8-aeee-c390c62dc161",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Installation House Inlet &amp; Reinstatement Pavement, Lokasi: C-23/2/1-1 s.d C-23/2/1-23, Jadwal: 01-08-2026 s/d 29-12-2026, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P4 - Zone 1",
+      "street": "C-23/2/1-1 s.d C-23/2/1-23",
+      "polyline": "-6.1363809 106.8000168",
+      "start_date": "2026-08-01T00:00:00+07:00",
+      "end_date": "2026-12-29T00:00:00+07:00"
+    },
+    {
+      "id": "c8e25193-12ad-45b1-a1cd-59f1c19eb92f",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Installation House Inlet &amp; Reinstatement Pavement, Lokasi: C-23/2/1-46 s.d C-23/2/1-19, Jadwal: 07-09-2026 s/d 05-01-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P4 - Zone 1",
+      "street": "C-23/2/1-46 s.d C-23/2/1-19",
+      "polyline": "-6.1307054 106.8045598",
+      "start_date": "2026-09-07T00:00:00+07:00",
+      "end_date": "2027-01-05T00:00:00+07:00"
+    },
+    {
+      "id": "4dc64bdd-0437-4a1b-b165-1615e5fae203",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Installation House Inlet &amp; Reinstatement Pavement, Lokasi: C-24/2/1-19.1 s.d C-24/2/1-22, Jadwal: 25-09-2026 s/d 19-01-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P4 - Zone 1",
+      "street": "C-24/2/1-19.1 s.d C-24/2/1-22",
+      "polyline": "-6.1295553 106.8050708",
+      "start_date": "2026-09-25T00:00:00+07:00",
+      "end_date": "2027-01-19T00:00:00+07:00"
     },
     {
       "id": "fc6785a9-a84a-46ee-b7d7-96e6fa2ef7d9",
@@ -826,6 +815,127 @@
       "end_date": "2027-03-02T00:00:00+07:00"
     },
     {
+      "id": "e50c8dea-306e-49cc-96a6-98d06f459a59",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Boring Horizontal Directional Drilling (HDD) and HDPE Pipe Installation., Installation Joint Pit Precast, Reinstatement, Lokasi: SKTT 150 kV Ruas GIS Menteng - RSS Monas - JP 9, Jadwal: 26-06-2026 s/d 26-12-2026, Dampak: Dampak terhadap lalu lintas adanya pemagaran, Penanggung Jawab: PT MRT Jakarta",
+      "street": "SKTT 150 kV Ruas GIS Menteng - RSS Monas - JP 9",
+      "polyline": "-6.1803420 106.8320290",
+      "start_date": "2026-06-26T00:00:00+07:00",
+      "end_date": "2026-12-26T00:00:00+07:00"
+    },
+    {
+      "id": "c9b31005-a018-4403-bfd3-fc8ef11aa7b9",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Kota, Lokasi: Stasiun MRT Kota (CP203), Jadwal: 01-09-2021 s/d Oktober 2029, Dampak: Dampak terhadap lalu lintas dan akses pejalan kaki dengan tahapan rekayasa lalu lintas menyesuaikan tahapan pekerjaan, namun tetap disediakan lajur alternatif untuk pengendara dan akses pejalan kaki, Penanggung Jawab: PT MRT Jakarta",
+      "street": "Stasiun MRT Kota (CP203)",
+      "polyline": "-6.1428380 106.8149690",
+      "start_date": "2021-09-01T00:00:00+07:00",
+      "end_date": "2029-10-30T00:00:00+07:00"
+    },
+    {
+      "id": "6847b905-a0b5-4789-bc70-963b811dc751",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Glodok, Lokasi: Stasiun MRT Glodok (CP203), Jadwal: 01-09-2021 s/d Oktober 2029, Dampak: Dampak terhadap lalu lintas dan akses pejalan kaki dengan tahapan rekayasa lalu lintas menyesuaikan tahapan pekerjaan, namun tetap disediakan lajur alternatif untuk pengendara dan akses pejalan kaki, Penanggung Jawab: PT MRT Jakarta",
+      "street": "Stasiun MRT Glodok (CP203)",
+      "polyline": "-6.1492230 106.8167100",
+      "start_date": "2021-09-01T00:00:00+07:00",
+      "end_date": "2029-10-30T00:00:00+07:00"
+    },
+    {
+      "id": "addf88ab-3827-49d4-b539-552ec530e98c",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Monas, Lokasi: Stasiun MRT Monas (CP201), Jadwal: Juni 2020 s/d Desember 2027, Dampak: Dampak terhadap lalu lintas adanya pemagaran trotoar dan dampak pejalan kaki namun selalu disediakan jalur pejalan kaki alternative sementara dan perambuan, Penanggung Jawab: PT MRT Jakarta",
+      "street": "Stasiun MRT Monas (CP201)",
+      "polyline": "-6.1794990 106.8235950",
+      "start_date": "2020-06-01T00:00:00+07:00",
+      "end_date": "2027-12-30T00:00:00+07:00"
+    },
+    {
+      "id": "27bec579-dc1e-4685-895a-84b59ed937f4",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pembangunan Entrance 6 dan koridor Stasiun MRT Thamrin , serta Reinstatement Trotoar, Lokasi: Stasiun MRT Thamrin (CP201), Jadwal: Januari 2025 s/d Desember 2027, Dampak: Dampak terhadap lalu lintas adanya pemagaran trotoar dan dampak pejalan kaki namun selalu disediakan jalur pejalan kaki alternative sementara dan perambuan, Penanggung Jawab: PT MRT Jakarta",
+      "street": "Stasiun MRT Thamrin (CP201)",
+      "polyline": "-6.1807200 106.8225130",
+      "start_date": "2025-01-01T00:00:00+07:00",
+      "end_date": "2027-12-30T00:00:00+07:00"
+    },
+    {
+      "id": "8f480004-754d-46ec-9a1a-ccfd842b0143",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Thamrin dan Reistatement Trotoar, Lokasi: Stasiun MRT Thamrin (CP201), Jadwal: Juni 2020 s/d Desember 2027, Dampak: Dampak terhadap lalu lintas adanya pemagaran trotoar dan dampak pejalan kaki namun selalu disediakan jalur pejalan kaki alternative sementara dan perambuan, Penanggung Jawab: PT MRT Jakarta",
+      "street": "Stasiun MRT Thamrin (CP201)",
+      "polyline": "-6.1852320 106.8230410",
+      "start_date": "2020-06-01T00:00:00+07:00",
+      "end_date": "2027-12-30T00:00:00+07:00"
+    },
+    {
+      "id": "cfe96140-d34d-45a0-a33b-d76aa3dc228d",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Reinstatement Trotoar sisi barat dan timur, Lokasi: Reinstatement Trotoar oleh MRT CP201 di Jl.MH.Thamrin, Jadwal: Februari 2026 s/d Desember 2026, Dampak: Dampak terhadap lalu lintas adanya pemagaran trotoar dan dampak pejalan kaki namun selalu disediakan jalur pejalan kaki alternative sementara dan perambuan, Penanggung Jawab: PT MRT Jakarta",
+      "street": "Reinstatement Trotoar oleh MRT CP201 di Jl.MH.Thamrin",
+      "polyline": "-6.1904180 106.8229320",
+      "start_date": "2026-02-01T00:00:00+07:00",
+      "end_date": "2026-12-30T00:00:00+07:00"
+    },
+    {
+      "id": "105ee0ff-3c8e-44ea-972f-bd7fc447f70d",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Harmoni, Pembangunan Stasiun MRT Sawah Besar, Pembangunan Stasiun MRT Mangga Besar, Lokasi: Stasiun MRT Harmoni, Stasiun Sawah Besar dan Stasiun Mangga Besar (CP202), Jadwal: Juli 2022 s/d Desember 2029, Dampak: Dampak Pengalihan Lajur Jalan, namun telah disediakan tambahan lajur contraflow sehingga terdapat 3 lajur ke arah kota dan 3 lajur ke arah monas, Penanggung Jawab: PT MRT Jakarta",
+      "street": "Stasiun MRT Harmoni, Stasiun Sawah Besar dan Stasiun Mangga Besar (CP202)",
+      "polyline": "-6.1674340 106.8206520",
+      "start_date": "2022-07-01T00:00:00+07:00",
+      "end_date": "2029-12-30T00:00:00+07:00"
+    },
+    {
+      "id": "9b3bf64e-30bf-4b59-9f7f-de737cfcf24b",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pekerjaan Bak Chamber (On Going), Lokasi: Jl. Muara Baru, Jadwal: 07-07-2025 s/d 22-01-2027, Dampak: Potensi dampak terhadap arus lalu lintas, Pejalan Kaki atau akses lingkungan karena diperlukan penutupan jalan pada area pekerjaan, Penanggung Jawab: PAM Jaya",
+      "street": "Jl. Muara Baru",
+      "polyline": "-6.1192650 106.8048200",
+      "start_date": "2025-07-07T00:00:00+07:00",
+      "end_date": "2027-01-22T00:00:00+07:00"
+    },
+    {
+      "id": "4a8d9551-8e38-44fc-b3e1-54044b4a3fa4",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pembangunan Sistem Drainase Perkotaan, Lokasi: Pembangunan Saluran Drainase Jalan Karang Tengah Raya Kecamatan Cilandak, Jadwal: 25 Maret 2026 s/d 19 Desember 2026, Dampak: Adanya rekayasa lalu lintas, pengaruh terhadap mobilitas pejalan kaki, dan akses keluar-masuk lingkungan di sekitar lokasi pekerjaan, Penanggung Jawab: Suku Dinas Sumber Daya Air Kota Adm Jakarta Selatan",
+      "street": "Pembangunan Saluran Drainase Jalan Karang Tengah Raya Kecamatan Cilandak",
+      "polyline": "-6.3006690 106.7801120",
+      "start_date": "2026-03-25T00:00:00+07:00",
+      "end_date": "2026-12-19T00:00:00+07:00"
+    },
+    {
+      "id": "dd699b5e-0a25-4dde-9a4c-76f47efaa2b2",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Normalisasi Saluran Jacking, Lokasi: Pekerjaan Konstruksi PembangunanSaluran Jl. Raya PKP Segmen Taufik Hidayah Arena Menuju Kali Cipinang Kelurahan Kelapa Dua Wetan, CIbubur Kecamatan Ciracas, Jadwal: 02 Juli 2026 s/d 29-12-2026, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Sudin SDA Jakarta Timur",
+      "street": "Pekerjaan Konstruksi PembangunanSaluran Jl. Raya PKP Segmen Taufik Hidayah Arena Menuju Kali Cipinang Kelurahan Kelapa Dua Wetan, CIbubur Kecamatan Ciracas",
+      "polyline": "-6.3404186 106.8756323",
+      "start_date": "2026-07-02T00:00:00+07:00",
+      "end_date": "2026-12-29T00:00:00+07:00"
+    },
+    {
       "id": "043c2318-e243-4d4b-9ad8-3d1ed272e038",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -846,17 +956,6 @@
       "polyline": "-6.2234052 106.8069965",
       "start_date": "2026-10-31T00:00:00+07:00",
       "end_date": "2026-12-30T00:00:00+07:00"
-    },
-    {
-      "id": "0e43bd2b-1415-4910-ba60-116e27ed34a9",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air Limbah  Kawasan Ancol, Jenis Pekerjaan: Boring Manual Pipa Air Limbah, Lokasi: Kawasan Ancol, Jadwal: 28-08-2026 s/d 31-12-2026, Dampak: Posisi Di dalam kawasan ancol, 6. Penanggung Jawab: Perumda PAL Jaya",
-      "street": "Kawasan Ancol",
-      "polyline": "-6.1250923 106.8384436",
-      "start_date": "2026-08-28T00:00:00+07:00",
-      "end_date": "2026-12-31T00:00:00+07:00"
     },
     {
       "id": "d4a93ea9-6039-4adc-af2c-2b0792119bec",
@@ -889,6 +988,17 @@
       "street": "TB Simatupang",
       "polyline": "-6.2927089 106.8018863",
       "start_date": "2026-11-01T00:00:00+07:00",
+      "end_date": "2026-12-31T00:00:00+07:00"
+    },
+    {
+      "id": "0e43bd2b-1415-4910-ba60-116e27ed34a9",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air Limbah  Kawasan Ancol, Jenis Pekerjaan: Boring Manual Pipa Air Limbah, Lokasi: Kawasan Ancol, Jadwal: 28-08-2026 s/d 31-12-2026, Dampak: Posisi Di dalam kawasan ancol, 6. Penanggung Jawab: Perumda PAL Jaya",
+      "street": "Kawasan Ancol",
+      "polyline": "-6.1250923 106.8384436",
+      "start_date": "2026-08-28T00:00:00+07:00",
       "end_date": "2026-12-31T00:00:00+07:00"
     },
     {
@@ -969,72 +1079,6 @@
       "end_date": "2027-03-30T00:00:00+07:00"
     },
     {
-      "id": "6e7a32b1-f154-4264-963a-2307692c313c",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Jembatan Penyeberangan Orang GOR Ciracas Jalan Raya Bogor, Lokasi: Jalan Raya Bogor, Jadwal: 19-05-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
-      "street": "Jalan Raya Bogor",
-      "polyline": "-6.3251480 106.8641220",
-      "start_date": "2026-05-19T00:00:00+07:00",
-      "end_date": "2026-12-14T00:00:00+07:00"
-    },
-    {
-      "id": "e50c8dea-306e-49cc-96a6-98d06f459a59",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Boring Horizontal Directional Drilling (HDD) and HDPE Pipe Installation., Installation Joint Pit Precast, Reinstatement, Lokasi: SKTT 150 kV Ruas GIS Menteng - RSS Monas - JP 9, Jadwal: 26-06-2026 s/d 26-12-2026, Dampak: Dampak terhadap lalu lintas adanya pemagaran, Penanggung Jawab: PT MRT Jakarta",
-      "street": "SKTT 150 kV Ruas GIS Menteng - RSS Monas - JP 9",
-      "polyline": "-6.1803420 106.8320290",
-      "start_date": "2026-06-26T00:00:00+07:00",
-      "end_date": "2026-12-26T00:00:00+07:00"
-    },
-    {
-      "id": "6021d6d0-fdec-496b-8759-dec51955db5d",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Prasarana Jaringan Utilitas Jl. Otto Iskandardinata Lanjutan, Lokasi: Jl. Otto Iskandardinata Lanjutan, Jadwal: 18-07-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
-      "street": "Jl. Otto Iskandardinata Lanjutan",
-      "polyline": "-6.2260890 106.8671740",
-      "start_date": "2026-07-18T00:00:00+07:00",
-      "end_date": "2026-12-14T00:00:00+07:00"
-    },
-    {
-      "id": "718bc85f-c6d0-4a65-9e6b-caadc9cb06e7",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Prasarana Jaringan Utilitas Jl.Pemuda Lanjutan, Lokasi: Jl. Pemuda Lanjutan, Jadwal: 18-07-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
-      "street": "Jl. Pemuda Lanjutan",
-      "polyline": "-6.1922240 106.8754110",
-      "start_date": "2026-07-18T00:00:00+07:00",
-      "end_date": "2026-12-14T00:00:00+07:00"
-    },
-    {
-      "id": "e19a8ec2-fbd0-4e09-b87d-b87b557e6f32",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Prasarana Jaringan Utilitas Jl. DI Panjaitan cs, Lokasi: Jl. DI Panjaitan cs, Jadwal: 23-07-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
-      "street": "Jl. DI Panjaitan cs",
-      "polyline": "-6.2498530 106.8735350",
-      "start_date": "2026-07-23T00:00:00+07:00",
-      "end_date": "2026-12-14T00:00:00+07:00"
-    },
-    {
-      "id": "553760a4-5e31-4bc4-99d3-7bbbd6bd7aaf",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Prasarana Jaringan Utilitas Jl. Matraman, Lokasi: Jl. Matraman Lanjutan, Jadwal: 23-07-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
-      "street": "Jl. Matraman Lanjutan",
-      "polyline": "-6.2085430 106.8591410",
-      "start_date": "2026-07-23T00:00:00+07:00",
-      "end_date": "2026-12-14T00:00:00+07:00"
-    },
-    {
       "id": "cbe290f4-7bff-4146-8390-47d35200e078",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -1090,15 +1134,26 @@
       "end_date": "2027-08-05T00:00:00+07:00"
     },
     {
-      "id": "02648647-a043-43a1-a6b4-53633523a89b",
+      "id": "6e7a32b1-f154-4264-963a-2307692c313c",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
       "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan / Peningkatan Kualitas Pencahayaan Kota Mendukung Penerangan Jalan Umum Di Jak Pus Zona 1, Lokasi: JL. Imam Bonjol, Jadwal: 16-07-2026 s/d 11-12-2026, Dampak: Potensi gangguan terhadap pejalan kaki akibat galian pada trotoar, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang PJSU",
-      "street": "JL. Imam Bonjol",
-      "polyline": "-6.1998240 106.8298190",
-      "start_date": "2026-07-16T00:00:00+07:00",
-      "end_date": "2026-12-11T00:00:00+07:00"
+      "description": "Jenis Pekerjaan: Pembangunan Jembatan Penyeberangan Orang GOR Ciracas Jalan Raya Bogor, Lokasi: Jalan Raya Bogor, Jadwal: 19-05-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
+      "street": "Jalan Raya Bogor",
+      "polyline": "-6.3251480 106.8641220",
+      "start_date": "2026-05-19T00:00:00+07:00",
+      "end_date": "2026-12-14T00:00:00+07:00"
+    },
+    {
+      "id": "6021d6d0-fdec-496b-8759-dec51955db5d",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pembangunan Prasarana Jaringan Utilitas Jl. Otto Iskandardinata Lanjutan, Lokasi: Jl. Otto Iskandardinata Lanjutan, Jadwal: 18-07-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
+      "street": "Jl. Otto Iskandardinata Lanjutan",
+      "polyline": "-6.2260890 106.8671740",
+      "start_date": "2026-07-18T00:00:00+07:00",
+      "end_date": "2026-12-14T00:00:00+07:00"
     },
     {
       "id": "952ca1c5-93a1-417d-9b84-4f87dc7e38d7",
@@ -1134,28 +1189,6 @@
       "end_date": "2027-02-13T00:00:00+07:00"
     },
     {
-      "id": "c9b31005-a018-4403-bfd3-fc8ef11aa7b9",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Kota, Lokasi: Stasiun MRT Kota (CP203), Jadwal: 01-09-2021 s/d Oktober 2029, Dampak: Dampak terhadap lalu lintas dan akses pejalan kaki dengan tahapan rekayasa lalu lintas menyesuaikan tahapan pekerjaan, namun tetap disediakan lajur alternatif untuk pengendara dan akses pejalan kaki, Penanggung Jawab: PT MRT Jakarta",
-      "street": "Stasiun MRT Kota (CP203)",
-      "polyline": "-6.1428380 106.8149690",
-      "start_date": "2021-09-01T00:00:00+07:00",
-      "end_date": "2029-10-30T00:00:00+07:00"
-    },
-    {
-      "id": "e8b0c91e-bd5d-4fda-b6b6-d971840eac02",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan / Peningkatan Kualitas Pencahayaan Kota Mendukung Penerangan Jalan Umum Di Jakut Zona 1, Lokasi: JL. Raya Cilincing, Jadwal: 07-08-2026 s/d 04-12-2026, Dampak: Potensi gangguan terhadap pejalan kaki akibat galian pada trotoar, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang PJSU",
-      "street": "JL. Raya Cilincing",
-      "polyline": "-6.1079244 106.9228508",
-      "start_date": "2026-08-07T00:00:00+07:00",
-      "end_date": "2026-12-04T00:00:00+07:00"
-    },
-    {
       "id": "7aaafcac-1e07-48f9-a78f-54a8405cb1a1",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -1189,81 +1222,59 @@
       "end_date": "2026-12-20T00:00:00+07:00"
     },
     {
-      "id": "6847b905-a0b5-4789-bc70-963b811dc751",
+      "id": "718bc85f-c6d0-4a65-9e6b-caadc9cb06e7",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
       "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Glodok, Lokasi: Stasiun MRT Glodok (CP203), Jadwal: 01-09-2021 s/d Oktober 2029, Dampak: Dampak terhadap lalu lintas dan akses pejalan kaki dengan tahapan rekayasa lalu lintas menyesuaikan tahapan pekerjaan, namun tetap disediakan lajur alternatif untuk pengendara dan akses pejalan kaki, Penanggung Jawab: PT MRT Jakarta",
-      "street": "Stasiun MRT Glodok (CP203)",
-      "polyline": "-6.1492230 106.8167100",
-      "start_date": "2021-09-01T00:00:00+07:00",
-      "end_date": "2029-10-30T00:00:00+07:00"
+      "description": "Jenis Pekerjaan: Pembangunan Prasarana Jaringan Utilitas Jl.Pemuda Lanjutan, Lokasi: Jl. Pemuda Lanjutan, Jadwal: 18-07-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
+      "street": "Jl. Pemuda Lanjutan",
+      "polyline": "-6.1922240 106.8754110",
+      "start_date": "2026-07-18T00:00:00+07:00",
+      "end_date": "2026-12-14T00:00:00+07:00"
     },
     {
-      "id": "addf88ab-3827-49d4-b539-552ec530e98c",
+      "id": "e19a8ec2-fbd0-4e09-b87d-b87b557e6f32",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
       "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Monas, Lokasi: Stasiun MRT Monas (CP201), Jadwal: Juni 2020 s/d Desember 2027, Dampak: Dampak terhadap lalu lintas adanya pemagaran trotoar dan dampak pejalan kaki namun selalu disediakan jalur pejalan kaki alternative sementara dan perambuan, Penanggung Jawab: PT MRT Jakarta",
-      "street": "Stasiun MRT Monas (CP201)",
-      "polyline": "-6.1794990 106.8235950",
-      "start_date": "2020-06-01T00:00:00+07:00",
-      "end_date": "2027-12-30T00:00:00+07:00"
+      "description": "Jenis Pekerjaan: Pembangunan Prasarana Jaringan Utilitas Jl. DI Panjaitan cs, Lokasi: Jl. DI Panjaitan cs, Jadwal: 23-07-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
+      "street": "Jl. DI Panjaitan cs",
+      "polyline": "-6.2498530 106.8735350",
+      "start_date": "2026-07-23T00:00:00+07:00",
+      "end_date": "2026-12-14T00:00:00+07:00"
     },
     {
-      "id": "27bec579-dc1e-4685-895a-84b59ed937f4",
+      "id": "553760a4-5e31-4bc4-99d3-7bbbd6bd7aaf",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
       "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Entrance 6 dan koridor Stasiun MRT Thamrin , serta Reinstatement Trotoar, Lokasi: Stasiun MRT Thamrin (CP201), Jadwal: Januari 2025 s/d Desember 2027, Dampak: Dampak terhadap lalu lintas adanya pemagaran trotoar dan dampak pejalan kaki namun selalu disediakan jalur pejalan kaki alternative sementara dan perambuan, Penanggung Jawab: PT MRT Jakarta",
-      "street": "Stasiun MRT Thamrin (CP201)",
-      "polyline": "-6.1807200 106.8225130",
-      "start_date": "2025-01-01T00:00:00+07:00",
-      "end_date": "2027-12-30T00:00:00+07:00"
+      "description": "Jenis Pekerjaan: Pembangunan Prasarana Jaringan Utilitas Jl. Matraman, Lokasi: Jl. Matraman Lanjutan, Jadwal: 23-07-2026 s/d 14-12-2026, Dampak: Terdapat potensi yang menimbulkan kemacetan, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang Prasarana dan Sarana Utilitas Kota",
+      "street": "Jl. Matraman Lanjutan",
+      "polyline": "-6.2085430 106.8591410",
+      "start_date": "2026-07-23T00:00:00+07:00",
+      "end_date": "2026-12-14T00:00:00+07:00"
     },
     {
-      "id": "8f480004-754d-46ec-9a1a-ccfd842b0143",
+      "id": "02648647-a043-43a1-a6b4-53633523a89b",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
       "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Thamrin dan Reistatement Trotoar, Lokasi: Stasiun MRT Thamrin (CP201), Jadwal: Juni 2020 s/d Desember 2027, Dampak: Dampak terhadap lalu lintas adanya pemagaran trotoar dan dampak pejalan kaki namun selalu disediakan jalur pejalan kaki alternative sementara dan perambuan, Penanggung Jawab: PT MRT Jakarta",
-      "street": "Stasiun MRT Thamrin (CP201)",
-      "polyline": "-6.1852320 106.8230410",
-      "start_date": "2020-06-01T00:00:00+07:00",
-      "end_date": "2027-12-30T00:00:00+07:00"
+      "description": "Jenis Pekerjaan: Pembangunan / Peningkatan Kualitas Pencahayaan Kota Mendukung Penerangan Jalan Umum Di Jak Pus Zona 1, Lokasi: JL. Imam Bonjol, Jadwal: 16-07-2026 s/d 11-12-2026, Dampak: Potensi gangguan terhadap pejalan kaki akibat galian pada trotoar, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang PJSU",
+      "street": "JL. Imam Bonjol",
+      "polyline": "-6.1998240 106.8298190",
+      "start_date": "2026-07-16T00:00:00+07:00",
+      "end_date": "2026-12-11T00:00:00+07:00"
     },
     {
-      "id": "cfe96140-d34d-45a0-a33b-d76aa3dc228d",
+      "id": "e8b0c91e-bd5d-4fda-b6b6-d971840eac02",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
       "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Reinstatement Trotoar sisi barat dan timur, Lokasi: Reinstatement Trotoar oleh MRT CP201 di Jl.MH.Thamrin, Jadwal: Februari 2026 s/d Desember 2026, Dampak: Dampak terhadap lalu lintas adanya pemagaran trotoar dan dampak pejalan kaki namun selalu disediakan jalur pejalan kaki alternative sementara dan perambuan, Penanggung Jawab: PT MRT Jakarta",
-      "street": "Reinstatement Trotoar oleh MRT CP201 di Jl.MH.Thamrin",
-      "polyline": "-6.1904180 106.8229320",
-      "start_date": "2026-02-01T00:00:00+07:00",
-      "end_date": "2026-12-30T00:00:00+07:00"
-    },
-    {
-      "id": "105ee0ff-3c8e-44ea-972f-bd7fc447f70d",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Stasiun MRT Harmoni, Pembangunan Stasiun MRT Sawah Besar, Pembangunan Stasiun MRT Mangga Besar, Lokasi: Stasiun MRT Harmoni, Stasiun Sawah Besar dan Stasiun Mangga Besar (CP202), Jadwal: Juli 2022 s/d Desember 2029, Dampak: Dampak Pengalihan Lajur Jalan, namun telah disediakan tambahan lajur contraflow sehingga terdapat 3 lajur ke arah kota dan 3 lajur ke arah monas, Penanggung Jawab: PT MRT Jakarta",
-      "street": "Stasiun MRT Harmoni, Stasiun Sawah Besar dan Stasiun Mangga Besar (CP202)",
-      "polyline": "-6.1674340 106.8206520",
-      "start_date": "2022-07-01T00:00:00+07:00",
-      "end_date": "2029-12-30T00:00:00+07:00"
-    },
-    {
-      "id": "9b3bf64e-30bf-4b59-9f7f-de737cfcf24b",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pekerjaan Bak Chamber (On Going), Lokasi: Jl. Muara Baru, Jadwal: 07-07-2025 s/d 22-01-2027, Dampak: Potensi dampak terhadap arus lalu lintas, Pejalan Kaki atau akses lingkungan karena diperlukan penutupan jalan pada area pekerjaan, Penanggung Jawab: PAM Jaya",
-      "street": "Jl. Muara Baru",
-      "polyline": "-6.1192650 106.8048200",
-      "start_date": "2025-07-07T00:00:00+07:00",
-      "end_date": "2027-01-22T00:00:00+07:00"
+      "description": "Jenis Pekerjaan: Pembangunan / Peningkatan Kualitas Pencahayaan Kota Mendukung Penerangan Jalan Umum Di Jakut Zona 1, Lokasi: JL. Raya Cilincing, Jadwal: 07-08-2026 s/d 04-12-2026, Dampak: Potensi gangguan terhadap pejalan kaki akibat galian pada trotoar, Penanggung Jawab: Dinas Bina Marga Provinsi DKI Jakarta, Bidang PJSU",
+      "street": "JL. Raya Cilincing",
+      "polyline": "-6.1079244 106.9228508",
+      "start_date": "2026-08-07T00:00:00+07:00",
+      "end_date": "2026-12-04T00:00:00+07:00"
     },
     {
       "id": "fe6d5939-3ce3-404f-b081-1b663dd07fbc",
@@ -1341,28 +1352,6 @@
       "polyline": "-6.1401448 106.8171185",
       "start_date": "2026-09-21T00:00:00+07:00",
       "end_date": "2027-05-25T00:00:00+07:00"
-    },
-    {
-      "id": "4a8d9551-8e38-44fc-b3e1-54044b4a3fa4",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pembangunan Sistem Drainase Perkotaan, Lokasi: Pembangunan Saluran Drainase Jalan Karang Tengah Raya Kecamatan Cilandak, Jadwal: 25 Maret 2026 s/d 19 Desember 2026, Dampak: Adanya rekayasa lalu lintas, pengaruh terhadap mobilitas pejalan kaki, dan akses keluar-masuk lingkungan di sekitar lokasi pekerjaan, Penanggung Jawab: Suku Dinas Sumber Daya Air Kota Adm Jakarta Selatan",
-      "street": "Pembangunan Saluran Drainase Jalan Karang Tengah Raya Kecamatan Cilandak",
-      "polyline": "-6.3006690 106.7801120",
-      "start_date": "2026-03-25T00:00:00+07:00",
-      "end_date": "2026-12-19T00:00:00+07:00"
-    },
-    {
-      "id": "dd699b5e-0a25-4dde-9a4c-76f47efaa2b2",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Normalisasi Saluran Jacking, Lokasi: Pekerjaan Konstruksi PembangunanSaluran Jl. Raya PKP Segmen Taufik Hidayah Arena Menuju Kali Cipinang Kelurahan Kelapa Dua Wetan, CIbubur Kecamatan Ciracas, Jadwal: 02 Juli 2026 s/d 29-12-2026, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Sudin SDA Jakarta Timur",
-      "street": "Pekerjaan Konstruksi PembangunanSaluran Jl. Raya PKP Segmen Taufik Hidayah Arena Menuju Kali Cipinang Kelurahan Kelapa Dua Wetan, CIbubur Kecamatan Ciracas",
-      "polyline": "-6.3404186 106.8756323",
-      "start_date": "2026-07-02T00:00:00+07:00",
-      "end_date": "2026-12-29T00:00:00+07:00"
     },
     {
       "id": "6d5d831b-19cf-4e9c-ba25-99ae0d45083e",
