@@ -947,17 +947,6 @@
       "end_date": "2026-12-11T00:00:00+07:00"
     },
     {
-      "id": "0e43bd2b-1415-4910-ba60-116e27ed34a9",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air Limbah  Kawasan Ancol, Jenis Pekerjaan: Boring Manual Pipa Air Limbah, Lokasi: Kawasan Ancol, Jadwal: 28-08-2026 s/d 31-12-2026, Dampak: Posisi Di dalam kawasan ancol, 6. Penanggung Jawab: Perumda PAL Jaya",
-      "street": "Kawasan Ancol",
-      "polyline": "-6.1250923 106.8384436",
-      "start_date": "2026-08-28T00:00:00+07:00",
-      "end_date": "2026-12-31T00:00:00+07:00"
-    },
-    {
       "id": "35e887d1-50e9-47be-aa58-d9cdaf89d81a",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -991,6 +980,17 @@
       "end_date": "2026-12-31T00:00:00+07:00"
     },
     {
+      "id": "0e43bd2b-1415-4910-ba60-116e27ed34a9",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air Limbah  Kawasan Ancol, Jenis Pekerjaan: Boring Manual Pipa Air Limbah, Lokasi: Kawasan Ancol, Jadwal: 28-08-2026 s/d 31-12-2026, Dampak: Posisi Di dalam kawasan ancol, 6. Penanggung Jawab: Perumda PAL Jaya",
+      "street": "Kawasan Ancol",
+      "polyline": "-6.1250923 106.8384436",
+      "start_date": "2026-08-28T00:00:00+07:00",
+      "end_date": "2026-12-31T00:00:00+07:00"
+    },
+    {
       "id": "9e955f15-58d6-45cb-b6a1-1391d97fad31",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -1020,6 +1020,61 @@
       "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
       "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
       "polyline": "-6.2109887 106.7966312",
+      "start_date": "2026-10-01T00:00:00+07:00",
+      "end_date": "2027-03-30T00:00:00+07:00"
+    },
+    {
+      "id": "903bcfc4-6551-4708-b8fb-294b4eff8657",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
+      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
+      "polyline": "-6.2115311 106.7968337",
+      "start_date": "2026-10-01T00:00:00+07:00",
+      "end_date": "2027-03-30T00:00:00+07:00"
+    },
+    {
+      "id": "d6ee1b93-382d-49d5-8c43-dba3068bf648",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
+      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
+      "polyline": "-6.2121644 106.7972644",
+      "start_date": "2026-10-01T00:00:00+07:00",
+      "end_date": "2027-03-30T00:00:00+07:00"
+    },
+    {
+      "id": "537d6281-c9a2-45c5-9de1-c2b6758fb030",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
+      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
+      "polyline": "-6.2133796 106.7977442",
+      "start_date": "2026-10-01T00:00:00+07:00",
+      "end_date": "2027-03-30T00:00:00+07:00"
+    },
+    {
+      "id": "9adcf882-3f0d-4a2e-abeb-050033a2c4c2",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
+      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
+      "polyline": "-6.2140890 106.7978496",
+      "start_date": "2026-10-01T00:00:00+07:00",
+      "end_date": "2027-03-30T00:00:00+07:00"
+    },
+    {
+      "id": "728fc3fe-4f32-432d-97d2-0db369902e77",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
+      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
+      "polyline": "-6.2149348 106.7978710",
       "start_date": "2026-10-01T00:00:00+07:00",
       "end_date": "2027-03-30T00:00:00+07:00"
     },
@@ -1068,28 +1123,6 @@
       "end_date": "2027-08-16T00:00:00+07:00"
     },
     {
-      "id": "903bcfc4-6551-4708-b8fb-294b4eff8657",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
-      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
-      "polyline": "-6.2115311 106.7968337",
-      "start_date": "2026-10-01T00:00:00+07:00",
-      "end_date": "2027-03-30T00:00:00+07:00"
-    },
-    {
-      "id": "d6ee1b93-382d-49d5-8c43-dba3068bf648",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
-      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
-      "polyline": "-6.2121644 106.7972644",
-      "start_date": "2026-10-01T00:00:00+07:00",
-      "end_date": "2027-03-30T00:00:00+07:00"
-    },
-    {
       "id": "a0260eb7-2818-484f-9855-7e84746188c5",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -1110,39 +1143,6 @@
       "polyline": "-6.1945580 106.8180020",
       "start_date": "2025-02-17T00:00:00+07:00",
       "end_date": "2027-07-05T00:00:00+07:00"
-    },
-    {
-      "id": "537d6281-c9a2-45c5-9de1-c2b6758fb030",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
-      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
-      "polyline": "-6.2133796 106.7977442",
-      "start_date": "2026-10-01T00:00:00+07:00",
-      "end_date": "2027-03-30T00:00:00+07:00"
-    },
-    {
-      "id": "9adcf882-3f0d-4a2e-abeb-050033a2c4c2",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
-      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
-      "polyline": "-6.2140890 106.7978496",
-      "start_date": "2026-10-01T00:00:00+07:00",
-      "end_date": "2027-03-30T00:00:00+07:00"
-    },
-    {
-      "id": "728fc3fe-4f32-432d-97d2-0db369902e77",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Nama Pekerjaan: Proyek Pemasangan Pipa Air LImbah dan HI Gedung Koni Jl gelora, Jenis Pekerjaan: Pipa Air limbah - MTBM, Lokasi: Jl Gelora Kec Tanah Abang Jakarta Selatan, Jadwal: 01-10-2026 s/d 30-03-2027, Dampak: Posisi di trotoar , Mengenai pejalan kaki, 6. Penanggung Jawab: Perumda PAL Jaya",
-      "street": "Jl Gelora Kec Tanah Abang Jakarta Selatan",
-      "polyline": "-6.2149348 106.7978710",
-      "start_date": "2026-10-01T00:00:00+07:00",
-      "end_date": "2027-03-30T00:00:00+07:00"
     },
     {
       "id": "b34b08bd-2879-480c-8d04-9836f71cfacc",
@@ -1264,6 +1264,83 @@
       "polyline": "-6.1998240 106.8298190",
       "start_date": "2026-07-16T00:00:00+07:00",
       "end_date": "2026-12-11T00:00:00+07:00"
+    },
+    {
+      "id": "fe6d5939-3ce3-404f-b081-1b663dd07fbc",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: persiapan jacking, Lokasi: E-12.0, Jadwal: 13-03-2025 s/d 13-10-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-12.0",
+      "polyline": "-6.1378816 106.8161882",
+      "start_date": "2025-03-13T00:00:00+07:00",
+      "end_date": "2027-10-13T00:00:00+07:00"
+    },
+    {
+      "id": "14dbf796-0070-431a-ac6b-f84b2fe0e4d7",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-13.0, Jadwal: 23-03-2025 s/d 17-09-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-13.0",
+      "polyline": "-6.1382948 106.8147126",
+      "start_date": "2025-03-23T00:00:00+07:00",
+      "end_date": "2027-09-17T00:00:00+07:00"
+    },
+    {
+      "id": "d2be8591-e6ee-4217-8140-6b29494e3588",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-14.0, Jadwal: 21-03-2025 s/d 02-08-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-14.0",
+      "polyline": "-6.1389300 106.8112700",
+      "start_date": "2025-03-21T00:00:00+07:00",
+      "end_date": "2027-08-02T00:00:00+07:00"
+    },
+    {
+      "id": "e553b6fc-0cde-4b5a-badc-bb77f6dcb09f",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.1/1.0, Jadwal: 29-12-2025 s/d 24-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-11.1/1.0",
+      "polyline": "-6.1433516 106.8178566",
+      "start_date": "2025-12-29T00:00:00+07:00",
+      "end_date": "2027-05-24T00:00:00+07:00"
+    },
+    {
+      "id": "636dab27-c7bd-493b-beda-5787f6303d56",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: shaft construction, Lokasi: E-11.1/1.1, Jadwal: 06-12-2025 s/d 05-03-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-11.1/1.1",
+      "polyline": "-6.1443081 106.8180161",
+      "start_date": "2025-12-06T00:00:00+07:00",
+      "end_date": "2027-03-05T00:00:00+07:00"
+    },
+    {
+      "id": "b86d1eed-8b8c-4174-90d2-456262453b78",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.3/1.0, Jadwal: 08-08-2026 s/d 25-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-11.3/1.0",
+      "polyline": "-6.1404678 106.8172969",
+      "start_date": "2026-08-08T00:00:00+07:00",
+      "end_date": "2027-05-25T00:00:00+07:00"
+    },
+    {
+      "id": "a49fd1f0-017e-4d76-af06-01a070b301ac",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.3/1.1, Jadwal: 21-09-2026 s/d 25-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-11.3/1.1",
+      "polyline": "-6.1401448 106.8171185",
+      "start_date": "2026-09-21T00:00:00+07:00",
+      "end_date": "2027-05-25T00:00:00+07:00"
     },
     {
       "id": "6d5d831b-19cf-4e9c-ba25-99ae0d45083e",
@@ -1431,50 +1508,6 @@
       "end_date": "2027-02-16T00:00:00+07:00"
     },
     {
-      "id": "fe6d5939-3ce3-404f-b081-1b663dd07fbc",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: persiapan jacking, Lokasi: E-12.0, Jadwal: 13-03-2025 s/d 13-10-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-12.0",
-      "polyline": "-6.1378816 106.8161882",
-      "start_date": "2025-03-13T00:00:00+07:00",
-      "end_date": "2027-10-13T00:00:00+07:00"
-    },
-    {
-      "id": "14dbf796-0070-431a-ac6b-f84b2fe0e4d7",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-13.0, Jadwal: 23-03-2025 s/d 17-09-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-13.0",
-      "polyline": "-6.1382948 106.8147126",
-      "start_date": "2025-03-23T00:00:00+07:00",
-      "end_date": "2027-09-17T00:00:00+07:00"
-    },
-    {
-      "id": "d2be8591-e6ee-4217-8140-6b29494e3588",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-14.0, Jadwal: 21-03-2025 s/d 02-08-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-14.0",
-      "polyline": "-6.1389300 106.8112700",
-      "start_date": "2025-03-21T00:00:00+07:00",
-      "end_date": "2027-08-02T00:00:00+07:00"
-    },
-    {
-      "id": "e553b6fc-0cde-4b5a-badc-bb77f6dcb09f",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.1/1.0, Jadwal: 29-12-2025 s/d 24-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-11.1/1.0",
-      "polyline": "-6.1433516 106.8178566",
-      "start_date": "2025-12-29T00:00:00+07:00",
-      "end_date": "2027-05-24T00:00:00+07:00"
-    },
-    {
       "id": "742b97da-1606-4450-b34d-bb9186d43259",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -1484,39 +1517,6 @@
       "polyline": "-6.1628010 106.8134850",
       "start_date": "2026-03-04T00:00:00+07:00",
       "end_date": "2027-04-22T00:00:00+07:00"
-    },
-    {
-      "id": "636dab27-c7bd-493b-beda-5787f6303d56",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: shaft construction, Lokasi: E-11.1/1.1, Jadwal: 06-12-2025 s/d 05-03-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-11.1/1.1",
-      "polyline": "-6.1443081 106.8180161",
-      "start_date": "2025-12-06T00:00:00+07:00",
-      "end_date": "2027-03-05T00:00:00+07:00"
-    },
-    {
-      "id": "b86d1eed-8b8c-4174-90d2-456262453b78",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.3/1.0, Jadwal: 08-08-2026 s/d 25-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-11.3/1.0",
-      "polyline": "-6.1404678 106.8172969",
-      "start_date": "2026-08-08T00:00:00+07:00",
-      "end_date": "2027-05-25T00:00:00+07:00"
-    },
-    {
-      "id": "a49fd1f0-017e-4d76-af06-01a070b301ac",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.3/1.1, Jadwal: 21-09-2026 s/d 25-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-11.3/1.1",
-      "polyline": "-6.1401448 106.8171185",
-      "start_date": "2026-09-21T00:00:00+07:00",
-      "end_date": "2027-05-25T00:00:00+07:00"
     },
     {
       "id": "4fec5989-7bc4-4dad-beb3-f125069c7c53",
