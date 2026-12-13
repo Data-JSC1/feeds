@@ -210,6 +210,28 @@
       "end_date": "2027-03-27T00:00:00+07:00"
     },
     {
+      "id": "26d12114-ae9f-4db2-8c2f-811ee18d3465",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: jacking pipa, Lokasi: C-18/3.4, Jadwal: 08-12-2024 s/d 25-03-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/3.4",
+      "polyline": "-6.1740325 106.8093881",
+      "start_date": "2024-12-08T00:00:00+07:00",
+      "end_date": "2027-03-25T00:00:00+07:00"
+    },
+    {
+      "id": "ce77e52d-d479-4c2c-9389-7dafe60b8841",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: jacking pipa, Lokasi: C-18/3.5, Jadwal: 17-09-2024 s/d 20-01-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/3.5",
+      "polyline": "-6.1729669 106.8091016",
+      "start_date": "2024-09-17T00:00:00+07:00",
+      "end_date": "2027-01-20T00:00:00+07:00"
+    },
+    {
       "id": "37e039e3-258d-408b-8b19-373ca8be1def",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -276,6 +298,72 @@
       "end_date": "2027-06-22T00:00:00+07:00"
     },
     {
+      "id": "6345d209-e536-4b55-a683-2c94ad4aadba",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: jacking pipa, Lokasi: C-18/4A.0, Jadwal: 04-03-2026 s/d 30-06-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/4A.0",
+      "polyline": "-6.1739749 106.8066280",
+      "start_date": "2026-03-04T00:00:00+07:00",
+      "end_date": "2027-06-30T00:00:00+07:00"
+    },
+    {
+      "id": "24c7bf2a-c0f6-44ac-bed2-53e6adaa6af0",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: jacking pipa, Lokasi: C-18/4B.0, Jadwal: 26-03-2026 s/d 24-06-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/4B.0",
+      "polyline": "-6.1737941 106.8066325",
+      "start_date": "2026-03-26T00:00:00+07:00",
+      "end_date": "2027-06-24T00:00:00+07:00"
+    },
+    {
+      "id": "cd6e08cb-ac6a-40c8-9e2f-32e3aaa62221",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: open trafic, Lokasi: C-18/5A.7, Jadwal: 01-03-2025 s/d 16-02-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/5A.7",
+      "polyline": "-6.1730767 106.8063844",
+      "start_date": "2025-03-01T00:00:00+07:00",
+      "end_date": "2027-02-16T00:00:00+07:00"
+    },
+    {
+      "id": "fc6785a9-a84a-46ee-b7d7-96e6fa2ef7d9",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: open trafic, Lokasi: C-18/5A.8, Jadwal: 18-03-2025 s/d 05-03-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/5A.8",
+      "polyline": "-6.1730846 106.8065429",
+      "start_date": "2025-03-18T00:00:00+07:00",
+      "end_date": "2027-03-05T00:00:00+07:00"
+    },
+    {
+      "id": "d276c4da-77ab-4e76-90d9-223a108374f8",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/5A.9, Jadwal: 27-06-2025 s/d 08-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/5A.9",
+      "polyline": "-6.1732730 106.8066930",
+      "start_date": "2025-06-27T00:00:00+07:00",
+      "end_date": "2027-05-08T00:00:00+07:00"
+    },
+    {
+      "id": "0e17085f-748e-4a18-99f4-86c160090afa",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/5A.10, Jadwal: 12-02-2025 s/d 11-06-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/5A.10",
+      "polyline": "-6.1732338 106.8068266",
+      "start_date": "2025-02-12T00:00:00+07:00",
+      "end_date": "2027-06-11T00:00:00+07:00"
+    },
+    {
       "id": "771fbcd9-9f32-4d4e-a004-e2417f0e26ff",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -320,15 +408,70 @@
       "end_date": "2026-12-23T00:00:00+07:00"
     },
     {
-      "id": "713c104e-423a-4a62-9bc5-ac9ea639276b",
+      "id": "61c5e315-1a53-4f8b-a45a-6f8280d4a063",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
       "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Menunggu Pipe Jacking, Lokasi: C-19/2.6, Jadwal: 23-04-2025 s/d 12-12-2026, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-19/2.6",
-      "polyline": "-6.1536940 106.8113912",
-      "start_date": "2025-04-23T00:00:00+07:00",
-      "end_date": "2026-12-12T00:00:00+07:00"
+      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/6.0, Jadwal: 14-11-2025 s/d 09-07-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/6.0",
+      "polyline": "-6.1725767 106.8084364",
+      "start_date": "2025-11-14T00:00:00+07:00",
+      "end_date": "2027-07-09T00:00:00+07:00"
+    },
+    {
+      "id": "7536a619-f3b7-4a81-9e5b-0769cb515a07",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: chemical gouting, Lokasi: C-18/7.0, Jadwal: 15-01-2026 s/d 08-04-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/7.0",
+      "polyline": "-6.1682729 106.8105938",
+      "start_date": "2026-01-15T00:00:00+07:00",
+      "end_date": "2027-04-08T00:00:00+07:00"
+    },
+    {
+      "id": "3bb4926d-28c9-4243-a6cd-d97b6f5aaad9",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: chemical gouting, Lokasi: C-18/7.1, Jadwal: 09-01-2026 s/d 31-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/7.1",
+      "polyline": "-6.1687682 106.8106388",
+      "start_date": "2026-01-09T00:00:00+07:00",
+      "end_date": "2027-05-31T00:00:00+07:00"
+    },
+    {
+      "id": "902ab8ee-a323-4af2-bb13-28037495b633",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/7.2, Jadwal: 18-04-2026 s/d 07-07-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/7.2",
+      "polyline": "-6.1687247 106.8097111",
+      "start_date": "2026-04-18T00:00:00+07:00",
+      "end_date": "2027-07-07T00:00:00+07:00"
+    },
+    {
+      "id": "584300ab-aab7-4ee6-b063-bfb01304bcd3",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/7.3, Jadwal: 16-07-2026 s/d 30-07-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/7.3",
+      "polyline": "-6.1686924 106.8090357",
+      "start_date": "2026-07-16T00:00:00+07:00",
+      "end_date": "2027-07-30T00:00:00+07:00"
+    },
+    {
+      "id": "4fad536c-a603-44df-9bf5-cbc5085f0269",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/8.0, Jadwal: 13-07-2024 s/d 23-06-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "C-18/8.0",
+      "polyline": "-6.1687596 106.8083087",
+      "start_date": "2024-07-13T00:00:00+07:00",
+      "end_date": "2027-06-23T00:00:00+07:00"
     },
     {
       "id": "da406266-9a57-41ee-bf0d-e1a951cbd3f8",
@@ -417,160 +560,6 @@
       "polyline": "-6.1295553 106.8050708",
       "start_date": "2026-09-25T00:00:00+07:00",
       "end_date": "2027-01-19T00:00:00+07:00"
-    },
-    {
-      "id": "26d12114-ae9f-4db2-8c2f-811ee18d3465",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: jacking pipa, Lokasi: C-18/3.4, Jadwal: 08-12-2024 s/d 25-03-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/3.4",
-      "polyline": "-6.1740325 106.8093881",
-      "start_date": "2024-12-08T00:00:00+07:00",
-      "end_date": "2027-03-25T00:00:00+07:00"
-    },
-    {
-      "id": "ce77e52d-d479-4c2c-9389-7dafe60b8841",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: jacking pipa, Lokasi: C-18/3.5, Jadwal: 17-09-2024 s/d 20-01-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/3.5",
-      "polyline": "-6.1729669 106.8091016",
-      "start_date": "2024-09-17T00:00:00+07:00",
-      "end_date": "2027-01-20T00:00:00+07:00"
-    },
-    {
-      "id": "6345d209-e536-4b55-a683-2c94ad4aadba",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: jacking pipa, Lokasi: C-18/4A.0, Jadwal: 04-03-2026 s/d 30-06-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/4A.0",
-      "polyline": "-6.1739749 106.8066280",
-      "start_date": "2026-03-04T00:00:00+07:00",
-      "end_date": "2027-06-30T00:00:00+07:00"
-    },
-    {
-      "id": "24c7bf2a-c0f6-44ac-bed2-53e6adaa6af0",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: jacking pipa, Lokasi: C-18/4B.0, Jadwal: 26-03-2026 s/d 24-06-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/4B.0",
-      "polyline": "-6.1737941 106.8066325",
-      "start_date": "2026-03-26T00:00:00+07:00",
-      "end_date": "2027-06-24T00:00:00+07:00"
-    },
-    {
-      "id": "cd6e08cb-ac6a-40c8-9e2f-32e3aaa62221",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: open trafic, Lokasi: C-18/5A.7, Jadwal: 01-03-2025 s/d 16-02-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/5A.7",
-      "polyline": "-6.1730767 106.8063844",
-      "start_date": "2025-03-01T00:00:00+07:00",
-      "end_date": "2027-02-16T00:00:00+07:00"
-    },
-    {
-      "id": "fc6785a9-a84a-46ee-b7d7-96e6fa2ef7d9",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: open trafic, Lokasi: C-18/5A.8, Jadwal: 18-03-2025 s/d 05-03-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/5A.8",
-      "polyline": "-6.1730846 106.8065429",
-      "start_date": "2025-03-18T00:00:00+07:00",
-      "end_date": "2027-03-05T00:00:00+07:00"
-    },
-    {
-      "id": "d276c4da-77ab-4e76-90d9-223a108374f8",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/5A.9, Jadwal: 27-06-2025 s/d 08-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/5A.9",
-      "polyline": "-6.1732730 106.8066930",
-      "start_date": "2025-06-27T00:00:00+07:00",
-      "end_date": "2027-05-08T00:00:00+07:00"
-    },
-    {
-      "id": "0e17085f-748e-4a18-99f4-86c160090afa",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/5A.10, Jadwal: 12-02-2025 s/d 11-06-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/5A.10",
-      "polyline": "-6.1732338 106.8068266",
-      "start_date": "2025-02-12T00:00:00+07:00",
-      "end_date": "2027-06-11T00:00:00+07:00"
-    },
-    {
-      "id": "61c5e315-1a53-4f8b-a45a-6f8280d4a063",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/6.0, Jadwal: 14-11-2025 s/d 09-07-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/6.0",
-      "polyline": "-6.1725767 106.8084364",
-      "start_date": "2025-11-14T00:00:00+07:00",
-      "end_date": "2027-07-09T00:00:00+07:00"
-    },
-    {
-      "id": "7536a619-f3b7-4a81-9e5b-0769cb515a07",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: chemical gouting, Lokasi: C-18/7.0, Jadwal: 15-01-2026 s/d 08-04-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/7.0",
-      "polyline": "-6.1682729 106.8105938",
-      "start_date": "2026-01-15T00:00:00+07:00",
-      "end_date": "2027-04-08T00:00:00+07:00"
-    },
-    {
-      "id": "3bb4926d-28c9-4243-a6cd-d97b6f5aaad9",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: chemical gouting, Lokasi: C-18/7.1, Jadwal: 09-01-2026 s/d 31-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/7.1",
-      "polyline": "-6.1687682 106.8106388",
-      "start_date": "2026-01-09T00:00:00+07:00",
-      "end_date": "2027-05-31T00:00:00+07:00"
-    },
-    {
-      "id": "902ab8ee-a323-4af2-bb13-28037495b633",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/7.2, Jadwal: 18-04-2026 s/d 07-07-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/7.2",
-      "polyline": "-6.1687247 106.8097111",
-      "start_date": "2026-04-18T00:00:00+07:00",
-      "end_date": "2027-07-07T00:00:00+07:00"
-    },
-    {
-      "id": "584300ab-aab7-4ee6-b063-bfb01304bcd3",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/7.3, Jadwal: 16-07-2026 s/d 30-07-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/7.3",
-      "polyline": "-6.1686924 106.8090357",
-      "start_date": "2026-07-16T00:00:00+07:00",
-      "end_date": "2027-07-30T00:00:00+07:00"
-    },
-    {
-      "id": "4fad536c-a603-44df-9bf5-cbc5085f0269",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: open traffic, Lokasi: C-18/8.0, Jadwal: 13-07-2024 s/d 23-06-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-18/8.0",
-      "polyline": "-6.1687596 106.8083087",
-      "start_date": "2024-07-13T00:00:00+07:00",
-      "end_date": "2027-06-23T00:00:00+07:00"
     },
     {
       "id": "d958f278-dd0d-4d8b-8b5a-80a8be69607e",
@@ -681,17 +670,6 @@
       "polyline": "-6.1515424 106.8119110",
       "start_date": "2024-12-01T00:00:00+07:00",
       "end_date": "2027-09-10T00:00:00+07:00"
-    },
-    {
-      "id": "3d059f9b-575e-4475-9ea6-6b3eb14ff282",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: jacking pipa, Lokasi: C-19/3.3, Jadwal: 05-05-2025 s/d 12-12-2026, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "C-19/3.3",
-      "polyline": "-6.1486350 106.8118105",
-      "start_date": "2025-05-05T00:00:00+07:00",
-      "end_date": "2026-12-12T00:00:00+07:00"
     },
     {
       "id": "24ac600e-5a60-420e-9c80-560f90e1b8e9",
@@ -947,6 +925,28 @@
       "end_date": "2026-12-31T00:00:00+07:00"
     },
     {
+      "id": "35e887d1-50e9-47be-aa58-d9cdaf89d81a",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Nama Pekerjaan: Rencana proyek penyambungan MRT Istora Senayan, Jenis Pekerjaan: Boring Mesin Pipa Air Limbah, Lokasi: Jl. Jenderal Sudirman, Jadwal: 31-10-2026 s/d 30-12-2026, Dampak: Posisi di taman dan pedestrian jalan, 6. Penanggung Jawab: Perumda PAL Jaya",
+      "street": "Jl. Jenderal Sudirman",
+      "polyline": "-6.2234052 106.8069965",
+      "start_date": "2026-10-31T00:00:00+07:00",
+      "end_date": "2026-12-30T00:00:00+07:00"
+    },
+    {
+      "id": "d4a93ea9-6039-4adc-af2c-2b0792119bec",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Nama Pekerjaan: Rencana proyek penyambungan Gedung Menara 165, Jenis Pekerjaan: Boring Mesin Pipa Air Limbah, Lokasi: TB Simatupang, Jadwal: 01-11-2026 s/d 31-12-2026, Dampak: Posisi di pedestrian jalan, 6. Penanggung Jawab: Perumda PAL Jaya",
+      "street": "TB Simatupang",
+      "polyline": "-6.2919521 106.8087275",
+      "start_date": "2026-11-01T00:00:00+07:00",
+      "end_date": "2026-12-31T00:00:00+07:00"
+    },
+    {
       "id": "cbe290f4-7bff-4146-8390-47d35200e078",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -1002,94 +1002,6 @@
       "end_date": "2027-08-05T00:00:00+07:00"
     },
     {
-      "id": "952ca1c5-93a1-417d-9b84-4f87dc7e38d7",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Waiting Jacking D450, Lokasi: C-7/1.4, Jadwal: 17-02-2025 s/d 05-07-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
-      "street": "C-7/1.4",
-      "polyline": "-6.1945580 106.8180020",
-      "start_date": "2025-02-17T00:00:00+07:00",
-      "end_date": "2027-07-05T00:00:00+07:00"
-    },
-    {
-      "id": "b34b08bd-2879-480c-8d04-9836f71cfacc",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Foundation Concrete, Lokasi: C-7.1, Jadwal: 09-07-2025 s/d 05-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
-      "street": "C-7.1",
-      "polyline": "-6.1937500 106.8164190",
-      "start_date": "2025-07-09T00:00:00+07:00",
-      "end_date": "2027-05-05T00:00:00+07:00"
-    },
-    {
-      "id": "01b9dd1c-b80d-4048-aaa2-b894b73207bc",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Waiting Jacking D800, Lokasi: C-7.2, Jadwal: 30-07-2024 s/d 13-02-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
-      "street": "C-7.2",
-      "polyline": "-6.1930960 106.8147270",
-      "start_date": "2024-07-30T00:00:00+07:00",
-      "end_date": "2027-02-13T00:00:00+07:00"
-    },
-    {
-      "id": "7aaafcac-1e07-48f9-a78f-54a8405cb1a1",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pipe Jacking  Work, Lokasi: C-8/2.0, Jadwal: 01-05-2025 s/d 25-02-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
-      "street": "C-8/2.0",
-      "polyline": "-6.1871100 106.8227380",
-      "start_date": "2025-05-01T00:00:00+07:00",
-      "end_date": "2027-02-25T00:00:00+07:00"
-    },
-    {
-      "id": "5bcbc9ef-0acd-4578-aad9-70583a7c5618",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pipe Jacking  Work, Lokasi: C-8/2.1, Jadwal: 31-10-2024 s/d 25-02-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
-      "street": "C-8/2.1",
-      "polyline": "-6.1870530 106.8206396",
-      "start_date": "2024-10-31T00:00:00+07:00",
-      "end_date": "2027-02-25T00:00:00+07:00"
-    },
-    {
-      "id": "54806328-a87c-42cd-b17d-1440261c75df",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Pipe Jacking  Work, Lokasi: C-8/2.2, Jadwal: 02-11-2024 s/d 20-12-2026, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
-      "street": "C-8/2.2",
-      "polyline": "-6.1871430 106.8183290",
-      "start_date": "2024-11-02T00:00:00+07:00",
-      "end_date": "2026-12-20T00:00:00+07:00"
-    },
-    {
-      "id": "35e887d1-50e9-47be-aa58-d9cdaf89d81a",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Nama Pekerjaan: Rencana proyek penyambungan MRT Istora Senayan, Jenis Pekerjaan: Boring Mesin Pipa Air Limbah, Lokasi: Jl. Jenderal Sudirman, Jadwal: 31-10-2026 s/d 30-12-2026, Dampak: Posisi di taman dan pedestrian jalan, 6. Penanggung Jawab: Perumda PAL Jaya",
-      "street": "Jl. Jenderal Sudirman",
-      "polyline": "-6.2234052 106.8069965",
-      "start_date": "2026-10-31T00:00:00+07:00",
-      "end_date": "2026-12-30T00:00:00+07:00"
-    },
-    {
-      "id": "d4a93ea9-6039-4adc-af2c-2b0792119bec",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Nama Pekerjaan: Rencana proyek penyambungan Gedung Menara 165, Jenis Pekerjaan: Boring Mesin Pipa Air Limbah, Lokasi: TB Simatupang, Jadwal: 01-11-2026 s/d 31-12-2026, Dampak: Posisi di pedestrian jalan, 6. Penanggung Jawab: Perumda PAL Jaya",
-      "street": "TB Simatupang",
-      "polyline": "-6.2919521 106.8087275",
-      "start_date": "2026-11-01T00:00:00+07:00",
-      "end_date": "2026-12-31T00:00:00+07:00"
-    },
-    {
       "id": "beb3653e-0aa9-4b87-b089-4dec55bc2d57",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -1121,6 +1033,39 @@
       "polyline": "-6.2105756 106.7965868",
       "start_date": "2026-10-01T00:00:00+07:00",
       "end_date": "2027-03-30T00:00:00+07:00"
+    },
+    {
+      "id": "952ca1c5-93a1-417d-9b84-4f87dc7e38d7",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Waiting Jacking D450, Lokasi: C-7/1.4, Jadwal: 17-02-2025 s/d 05-07-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
+      "street": "C-7/1.4",
+      "polyline": "-6.1945580 106.8180020",
+      "start_date": "2025-02-17T00:00:00+07:00",
+      "end_date": "2027-07-05T00:00:00+07:00"
+    },
+    {
+      "id": "b34b08bd-2879-480c-8d04-9836f71cfacc",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Foundation Concrete, Lokasi: C-7.1, Jadwal: 09-07-2025 s/d 05-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
+      "street": "C-7.1",
+      "polyline": "-6.1937500 106.8164190",
+      "start_date": "2025-07-09T00:00:00+07:00",
+      "end_date": "2027-05-05T00:00:00+07:00"
+    },
+    {
+      "id": "01b9dd1c-b80d-4048-aaa2-b894b73207bc",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Waiting Jacking D800, Lokasi: C-7.2, Jadwal: 30-07-2024 s/d 13-02-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
+      "street": "C-7.2",
+      "polyline": "-6.1930960 106.8147270",
+      "start_date": "2024-07-30T00:00:00+07:00",
+      "end_date": "2027-02-13T00:00:00+07:00"
     },
     {
       "id": "a8f72c05-347f-4b88-aa81-328eba4f4e73",
@@ -1189,6 +1134,39 @@
       "end_date": "2027-03-30T00:00:00+07:00"
     },
     {
+      "id": "7aaafcac-1e07-48f9-a78f-54a8405cb1a1",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pipe Jacking  Work, Lokasi: C-8/2.0, Jadwal: 01-05-2025 s/d 25-02-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
+      "street": "C-8/2.0",
+      "polyline": "-6.1871100 106.8227380",
+      "start_date": "2025-05-01T00:00:00+07:00",
+      "end_date": "2027-02-25T00:00:00+07:00"
+    },
+    {
+      "id": "5bcbc9ef-0acd-4578-aad9-70583a7c5618",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pipe Jacking  Work, Lokasi: C-8/2.1, Jadwal: 31-10-2024 s/d 25-02-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
+      "street": "C-8/2.1",
+      "polyline": "-6.1870530 106.8206396",
+      "start_date": "2024-10-31T00:00:00+07:00",
+      "end_date": "2027-02-25T00:00:00+07:00"
+    },
+    {
+      "id": "54806328-a87c-42cd-b17d-1440261c75df",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Pipe Jacking  Work, Lokasi: C-8/2.2, Jadwal: 02-11-2024 s/d 20-12-2026, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P2 - Zone 1",
+      "street": "C-8/2.2",
+      "polyline": "-6.1871430 106.8183290",
+      "start_date": "2024-11-02T00:00:00+07:00",
+      "end_date": "2026-12-20T00:00:00+07:00"
+    },
+    {
       "id": "6e7a32b1-f154-4264-963a-2307692c313c",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -1242,83 +1220,6 @@
       "polyline": "-6.2085430 106.8591410",
       "start_date": "2026-07-23T00:00:00+07:00",
       "end_date": "2026-12-14T00:00:00+07:00"
-    },
-    {
-      "id": "fe6d5939-3ce3-404f-b081-1b663dd07fbc",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: persiapan jacking, Lokasi: E-12.0, Jadwal: 13-03-2025 s/d 13-10-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-12.0",
-      "polyline": "-6.1378816 106.8161882",
-      "start_date": "2025-03-13T00:00:00+07:00",
-      "end_date": "2027-10-13T00:00:00+07:00"
-    },
-    {
-      "id": "14dbf796-0070-431a-ac6b-f84b2fe0e4d7",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-13.0, Jadwal: 23-03-2025 s/d 17-09-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-13.0",
-      "polyline": "-6.1382948 106.8147126",
-      "start_date": "2025-03-23T00:00:00+07:00",
-      "end_date": "2027-09-17T00:00:00+07:00"
-    },
-    {
-      "id": "d2be8591-e6ee-4217-8140-6b29494e3588",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-14.0, Jadwal: 21-03-2025 s/d 02-08-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-14.0",
-      "polyline": "-6.1389300 106.8112700",
-      "start_date": "2025-03-21T00:00:00+07:00",
-      "end_date": "2027-08-02T00:00:00+07:00"
-    },
-    {
-      "id": "e553b6fc-0cde-4b5a-badc-bb77f6dcb09f",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.1/1.0, Jadwal: 29-12-2025 s/d 24-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-11.1/1.0",
-      "polyline": "-6.1433516 106.8178566",
-      "start_date": "2025-12-29T00:00:00+07:00",
-      "end_date": "2027-05-24T00:00:00+07:00"
-    },
-    {
-      "id": "636dab27-c7bd-493b-beda-5787f6303d56",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: shaft construction, Lokasi: E-11.1/1.1, Jadwal: 06-12-2025 s/d 05-03-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-11.1/1.1",
-      "polyline": "-6.1443081 106.8180161",
-      "start_date": "2025-12-06T00:00:00+07:00",
-      "end_date": "2027-03-05T00:00:00+07:00"
-    },
-    {
-      "id": "b86d1eed-8b8c-4174-90d2-456262453b78",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.3/1.0, Jadwal: 08-08-2026 s/d 25-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-11.3/1.0",
-      "polyline": "-6.1404678 106.8172969",
-      "start_date": "2026-08-08T00:00:00+07:00",
-      "end_date": "2027-05-25T00:00:00+07:00"
-    },
-    {
-      "id": "a49fd1f0-017e-4d76-af06-01a070b301ac",
-      "type": "HAZARD",
-      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
-      "direction": "BOTH_DIRECTIONS",
-      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.3/1.1, Jadwal: 21-09-2026 s/d 25-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
-      "street": "E-11.3/1.1",
-      "polyline": "-6.1401448 106.8171185",
-      "start_date": "2026-09-21T00:00:00+07:00",
-      "end_date": "2027-05-25T00:00:00+07:00"
     },
     {
       "id": "6d5d831b-19cf-4e9c-ba25-99ae0d45083e",
@@ -1783,6 +1684,72 @@
       "end_date": "2028-08-21T00:00:00+07:00"
     },
     {
+      "id": "fe6d5939-3ce3-404f-b081-1b663dd07fbc",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: persiapan jacking, Lokasi: E-12.0, Jadwal: 13-03-2025 s/d 13-10-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-12.0",
+      "polyline": "-6.1378816 106.8161882",
+      "start_date": "2025-03-13T00:00:00+07:00",
+      "end_date": "2027-10-13T00:00:00+07:00"
+    },
+    {
+      "id": "14dbf796-0070-431a-ac6b-f84b2fe0e4d7",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-13.0, Jadwal: 23-03-2025 s/d 17-09-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-13.0",
+      "polyline": "-6.1382948 106.8147126",
+      "start_date": "2025-03-23T00:00:00+07:00",
+      "end_date": "2027-09-17T00:00:00+07:00"
+    },
+    {
+      "id": "d2be8591-e6ee-4217-8140-6b29494e3588",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-14.0, Jadwal: 21-03-2025 s/d 02-08-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-14.0",
+      "polyline": "-6.1389300 106.8112700",
+      "start_date": "2025-03-21T00:00:00+07:00",
+      "end_date": "2027-08-02T00:00:00+07:00"
+    },
+    {
+      "id": "e553b6fc-0cde-4b5a-badc-bb77f6dcb09f",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.1/1.0, Jadwal: 29-12-2025 s/d 24-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-11.1/1.0",
+      "polyline": "-6.1433516 106.8178566",
+      "start_date": "2025-12-29T00:00:00+07:00",
+      "end_date": "2027-05-24T00:00:00+07:00"
+    },
+    {
+      "id": "636dab27-c7bd-493b-beda-5787f6303d56",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: shaft construction, Lokasi: E-11.1/1.1, Jadwal: 06-12-2025 s/d 05-03-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-11.1/1.1",
+      "polyline": "-6.1443081 106.8180161",
+      "start_date": "2025-12-06T00:00:00+07:00",
+      "end_date": "2027-03-05T00:00:00+07:00"
+    },
+    {
+      "id": "b86d1eed-8b8c-4174-90d2-456262453b78",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.3/1.0, Jadwal: 08-08-2026 s/d 25-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-11.3/1.0",
+      "polyline": "-6.1404678 106.8172969",
+      "start_date": "2026-08-08T00:00:00+07:00",
+      "end_date": "2027-05-25T00:00:00+07:00"
+    },
+    {
       "id": "e70d15cf-551a-4be0-bf3b-d497bd62b50e",
       "type": "HAZARD",
       "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
@@ -1836,6 +1803,17 @@
       "polyline": "-6.1250948 106.8040092",
       "start_date": "2025-11-13T00:00:00+07:00",
       "end_date": "2027-12-23T00:00:00+07:00"
+    },
+    {
+      "id": "a49fd1f0-017e-4d76-af06-01a070b301ac",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "direction": "BOTH_DIRECTIONS",
+      "description": "Jenis Pekerjaan: Open Traffic Road Decking, Lokasi: E-11.3/1.1, Jadwal: 21-09-2026 s/d 25-05-2027, Dampak: Dampak hambatan terhadap lalu lintas kendaraan, pejalan kaki dan akses lingkungan, Penanggung Jawab: Kementerian PU, JSDP P3 - Zone 1",
+      "street": "E-11.3/1.1",
+      "polyline": "-6.1401448 106.8171185",
+      "start_date": "2026-09-21T00:00:00+07:00",
+      "end_date": "2027-05-25T00:00:00+07:00"
     },
     {
       "id": "a46f9c9b-660b-4ef0-a266-4fb324d62ee0",
